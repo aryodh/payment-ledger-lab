@@ -20,7 +20,7 @@ services:
       retries: 30
 
   migrate:
-    image: flyway/flyway:12.4.0-alpine@sha256:b43c3d9b7227687682a9124451ac3dbc9b0003eca65290ad1dcda760345bc680
+    image: flyway/flyway:13.14.0-alpine@sha256:459c9b7dd3dbeb2750c96143117ecaec28960e61ec775d07b8c63744eba59393
     depends_on:
       postgres:
         condition: service_healthy
